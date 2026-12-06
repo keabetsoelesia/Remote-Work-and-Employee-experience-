@@ -107,10 +107,10 @@ streamlit run app.py      # opens the dashboard in the browser
 | Page | Status |
 |---|---|
 | 1. Remote Work Overview | Complete |
-| 2. Remote Work Preferences | [UPDATE] |
-| 3. Productivity and Employee Experience | [UPDATE] |
-| 4. Remote Work Barriers | [UPDATE] |
-| 5. Employer Policies and Hybrid Work | [UPDATE] |
+| 2. Remote Work Preferences | Complete |
+| 3. Productivity and Employee Experience | Complete |
+| 4. Remote Work Barriers | Complete |
+| 5. Employer Policies and Hybrid Work | Complete |
 
 ## 11. Privacy
 
